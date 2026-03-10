@@ -1,0 +1,62 @@
+:root {
+  --clay-900: #1a0600;
+  --clay-800: #531500;
+  --clay-700: #8c2400;
+  --clay-600: #c53300;
+  --clay-500: #ff6b39;
+  --clay-400: #ff9672;
+  --clay-300: #ffc1ab;
+  --clay-200: #ffece5;
+
+  --clay-surface: #2a0b04;
+  --clay-surface-2: #351006;
+  --clay-border: rgba(255, 236, 229, 0.18);
+  --clay-highlight: rgba(255, 236, 229, 0.6);
+  --clay-shadow: rgba(9, 3, 1, 0.65);
+  --clay-glow: rgba(255, 107, 57, 0.35);
+
+  --clay-radius-lg: 28px;
+  --clay-radius-md: 20px;
+  --clay-radius-sm: 14px;
+
+  --clay-elevation-1: 0 12px 30px -18px var(--clay-shadow);
+  --clay-elevation-2: 0 18px 40px -20px var(--clay-shadow);
+  --clay-inset: inset 6px 6px 16px rgba(10, 3, 1, 0.5), inset -6px -6px 16px rgba(255, 193, 171, 0.08);
+  --clay-pressed: inset 8px 8px 18px rgba(10, 3, 1, 0.7), inset -8px -8px 18px rgba(255, 193, 171, 0.1);
+}
+
+.clay-surface {
+  background: linear-gradient(145deg, rgba(255, 150, 114, 0.12), rgba(83, 21, 0, 0.45));
+  box-shadow: var(--clay-elevation-1), var(--clay-inset);
+  border: 1px solid var(--clay-border);
+  border-radius: var(--clay-radius-lg);
+}
+
+.clay-float {
+  background: radial-gradient(circle at 20% 20%, rgba(255, 150, 114, 0.2), transparent 55%),
+    linear-gradient(135deg, rgba(255, 107, 57, 0.12), rgba(26, 6, 0, 0.85));
+  box-shadow: var(--clay-elevation-2), var(--clay-inset);
+  border: 1px solid var(--clay-border);
+  border-radius: var(--clay-radius-lg);
+}
+
+.clay-pressed {
+  box-shadow: var(--clay-pressed);
+}
+
+.clay-outline {
+  border: 1px solid rgba(255, 193, 171, 0.4);
+}
+
+.clay-focus {
+  outline: 2px solid rgba(255, 150, 114, 0.7);
+  outline-offset: 2px;
+}
+
+.clay-text {
+  color: var(--clay-200);
+}
+
+.clay-muted {
+  color: rgba(255, 193, 171, 0.75);
+}
